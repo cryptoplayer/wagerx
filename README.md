@@ -1,32 +1,42 @@
-# WagerX Forensic Agent (Wagie) 🛡️🤖 
+# WagerX — Crypto Casino Audit Engine 🛡️
 
-> **2026 Intelligence Engine for Crypto-Gambling Compliance & Risk Assessment**
+> Independent, real-money crypto casino audits. Queryable by AI agents via MCP and A2A.
 
-[![Wagie AI Uptime](https://img.shields.io/badge/Wagie_AI-Active-green?style=for-the-badge)](https://wagerx.io)
-[![Industry Experience](https://img.shields.io/badge/Forensic_Audit-8_Years-blue?style=for-the-badge)](https://wagerx.io/about)
+[![Live](https://img.shields.io/badge/wagerx.io-live-green?style=for-the-badge)](https://wagerx.io)
+[![MCP](https://img.shields.io/badge/MCP-wagerx.io%2Fmcp-blue?style=for-the-badge)](https://wagerx.io/agent-gateway)
+[![A2A](https://img.shields.io/badge/A2A-wagerx.io%2Fa2a-purple?style=for-the-badge)](https://wagerx.io/.well-known/agent.json)
 
-## 🚀 iGaming Intelligence Overview
-WagerX (Wagie) is the core engine behind **[WagerX.io](https://wagerx.io)**. Our mission is to clean up the high-risk "Ghost" casino neighborhood through a **Human-Led, AI-Assisted** model. 
+## What WagerX does
+WagerX deposits and withdraws **real crypto** at every casino it covers, times the payouts,
+tests support, and scores each operator on a transparent forensic points model.
+No pay-to-rank, no affiliate-driven scores.
 
-### 🧠 Forensic System Architecture
-Wagie operates on a modular, three-tier framework designed for **Maximum Transparency**:
+- 🏦 **Live withdrawal tests** — real money, real timestamps
+- 📊 **Trust scores** — transparent audit criteria, published methodology
+- ⚖️ **Regulatory watchdog** — license status and enforcement monitoring
+- 🤖 **Wagie** — the forensic AI agent answering questions on this data
 
-1. **The Cognitive Brain (NLP Engine):** Powered by GPT-4o for complex reasoning in 50+ languages.
-2. **The Forensic Memory (RAG Layer):** Accessing 8+ years of private data on "Ghost" network patterns.
-3. **The Action Layer (Sentinel Alerts):** Real-time monitoring for domain shifts and payout denials.
+## For AI agents & developers
+The full audit database is open to any agent — no API key, every answer Ed25519-signed.
 
-### 🛠️ Key Regulatory Capabilities
-* **Ghost Hunting:** Automated detection of predatory white-label code.
-* **License Verification:** Real-time tracking of MGA, Curacao GCB, and UKGC status.
-* **Payout Speed Audit:** On-chain verification of crypto withdrawal latency.
-* **Sentiment Scraper:** Identifying "Exit Scam" triggers on Reddit/Bitcointalk.
+| Interface | URL |
+|---|---|
+| MCP (streamable HTTP) | `https://wagerx.io/mcp` |
+| A2A (JSON-RPC) | `https://wagerx.io/a2a` |
+| Agent card | `https://wagerx.io/.well-known/agent.json` |
+| Signing key (JWK) | `https://wagerx.io/.well-known/wagerx-signing.json` |
+| Docs & quickstart | [wagerx.io/agent-gateway](https://wagerx.io/agent-gateway) |
 
-## ⚖️ Developer Transparency: "Don't Trust, Verify"
-While our primary forensic datasets are private, we open-source our **Compliance Logic** and **Architecture** to set a new standard in the iGaming affiliate space.
+MCP server code & tool reference: [cryptoplayer/wagerx-mcp](https://github.com/cryptoplayer/wagerx-mcp)
 
-- **Stack:** Python / Node.js / Agentic RAG
-- **Monitoring:** 24/7 Forensic Webhooks
-- **Auditor:** Andreas Ericsson (Founder since 2018)
+## Methodology
+How audits work, what the points model measures, and why:
+**[wagerx.io/methodology](https://wagerx.io/methodology)**
+
+## Maintainer
+Andreas Ericsson — auditing crypto casinos since 2018.
 
 ---
-**[Website](https://wagerx.io)** | **[Regulatory Intel](https://wagerx.io/regulatory-intel)** | **[X (Twitter)](https://x.com/Wagieagent)**
+**[Website](https://wagerx.io)** · **[Agent Gateway](https://wagerx.io/agent-gateway)** · **[X (Twitter)](https://x.com/Wagieagent)**
+
+*18+. Gambling involves risk. WagerX audits casinos; we do not take bets.*
