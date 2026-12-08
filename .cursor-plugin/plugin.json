@@ -1,0 +1,12 @@
+{
+  "name": "wagerx-evidence",
+  "version": "1.0.0",
+  "description": "Read-only WagerX casino test evidence, regulatory research and MCP/A2A directory records. Recorded findings are not safety guarantees.",
+  "author": {
+    "name": "Andreas Ericsson"
+  },
+  "homepage": "https://wagerx.io",
+  "repository": "https://github.com/cryptoplayer/wagerx",
+  "keywords": ["mcp", "research", "casino-evidence", "regulatory", "agentic-directory"],
+  "mcpServers": "mcp.json"
+}
